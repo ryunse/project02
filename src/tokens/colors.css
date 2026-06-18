@@ -1,0 +1,117 @@
+/* ================================================================
+   colors.css — Figma Color Primitives + Semantics
+   Source: Figma Y02ynqHuthtrMT7XIrqqdC / node 4030:10356
+   Raw hex values are ONLY allowed in this file.
+   All other files must reference via var(--color-*).
+   ================================================================ */
+
+/* ── Primitive: Brand Blue ─────────────────────────────────── */
+:root {
+  --color-brand-brand: #0046FF;
+  --color-brand-100:   #EFF5FF;
+  --color-brand-200:   #E5EEFF;
+  --color-brand-300:   #CDE0FF;
+  --color-brand-400:   #9DC1FF;
+  --color-brand-500:   #689EFF;
+  --color-brand-600:   #4A86FF;
+  --color-brand-700:   #2670FF;
+  --color-brand-800:   #005DF9;
+  --color-brand-900:   #0047E7;
+}
+
+/* ── Primitive: Grey (02 Greyscale collection) ─────────────── */
+:root {
+  --color-grey-0:   #FFFFFF;
+  --color-grey-100: #F3F6FB;
+  --color-grey-200: #E7EDF6;
+  --color-grey-300: #DCE2ED;
+  --color-grey-400: #C7CEDC;
+  --color-grey-500: #8B95A9;
+  --color-grey-550: #7E889B;
+  --color-grey-600: #576072;
+  --color-grey-700: #373E4D;
+  --color-grey-800: #242A34;
+  --color-grey-900: #121315;
+}
+
+/* ── Primitive: Functional ─────────────────────────────────── */
+:root {
+  --color-functional-red:          #D61111;
+  --color-functional-green:        #158463;
+  --color-functional-purple-deep:  #9336FF;
+  --color-functional-green-deep:   #008479;
+  --color-functional-orange-deep:  #FF4512;
+  --color-functional-neutral-gray: #CECECE;
+  --color-functional-gauge-blue:   #368DED;
+  --color-functional-gauge-teal:   #37D8D0;
+  --color-functional-gauge-purple: #8166D2;
+}
+
+/* ── Semantic: Primary ─────────────────────────────────────── */
+:root {
+  --color-primary:        var(--color-brand-brand);
+  --color-primary-hover:  var(--color-brand-800);
+  --color-primary-active: var(--color-brand-900);
+  --color-primary-subtle: var(--color-brand-100);
+  --color-primary-light:  var(--color-brand-200);
+  --color-primary-muted:  var(--color-brand-400);
+}
+
+/* ── Semantic: Text ────────────────────────────────────────── */
+:root {
+  --color-text-primary:   var(--color-grey-900);
+  --color-text-secondary: var(--color-grey-600);
+  --color-text-tertiary:  var(--color-grey-500);
+  --color-text-disabled:  var(--color-grey-400);
+  --color-text-inverse:   var(--color-grey-0);
+  --color-text-brand:     var(--color-brand-brand);
+  --color-text-error:     var(--color-functional-red);
+  --color-text-success:   var(--color-functional-green);
+}
+
+/* ── Semantic: Background ──────────────────────────────────── */
+:root {
+  --color-bg-primary:      var(--color-grey-0);
+  --color-bg-secondary:    var(--color-grey-100);
+  --color-bg-tertiary:     var(--color-grey-200);
+  --color-bg-dark:         var(--color-grey-900);
+  --color-bg-brand:        var(--color-brand-brand);
+  --color-bg-brand-subtle: var(--color-brand-100);
+  --color-bg-error:        var(--color-functional-red);
+  --color-bg-success:      var(--color-functional-green);
+}
+
+/* ── Semantic: Border ──────────────────────────────────────── */
+:root {
+  --color-border-default: var(--color-grey-300);
+  --color-border-strong:  var(--color-grey-400);
+  --color-border-subtle:  var(--color-grey-200);
+  --color-border-brand:   var(--color-brand-brand);
+  --color-border-error:   var(--color-functional-red);
+}
+
+/* ── Semantic: State ───────────────────────────────────────── */
+:root {
+  --color-state-error:   var(--color-functional-red);
+  --color-state-success: var(--color-functional-green);
+}
+
+/* ── Semantic: Label ───────────────────────────────────────── */
+:root {
+  --color-label-purple: var(--color-functional-purple-deep);
+  --color-label-green:  var(--color-functional-green-deep);
+  --color-label-orange: var(--color-functional-orange-deep);
+  --color-label-gray:   var(--color-functional-neutral-gray);
+}
+
+/* ── Semantic: Gauge ───────────────────────────────────────── */
+:root {
+  --color-gauge-blue:   var(--color-functional-gauge-blue);
+  --color-gauge-teal:   var(--color-functional-gauge-teal);
+  --color-gauge-purple: var(--color-functional-gauge-purple);
+}
+
+/* ── Semantic: Overlay ─────────────────────────────────────── */
+:root {
+  --color-dim: rgb(0 0 0 / 0.6);
+}
